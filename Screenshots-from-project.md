@@ -1,17 +1,15 @@
-![Home Page](https://github.com/BhupeshPruthi/WeatherUpdate/blob/main/Home_LightMode.png)
 
+![App Permission](https://github.com/BhupeshPruthi/WeatherUpdates/blob/master/Permission.png)
 
+![Home_Light_Mode](https://github.com/BhupeshPruthi/WeatherUpdates/blob/master/Home_LightMode.png)
 
-![Home Dark Mode](https://github.com/BhupeshPruthi/WeatherUpdate/blob/main/Home_DarkMode.png)
+![Home_Dark_Mode](https://github.com/BhupeshPruthi/WeatherUpdates/blob/master/Home_DarkMode.png)
 
+![Favourite_LightMode](https://github.com/BhupeshPruthi/WeatherUpdates/blob/master/Favourite_LightMode.png)
 
+![Favourite_DarkMode](https://github.com/BhupeshPruthi/WeatherUpdates/blob/master/Favourite_DarkMode.png)
 
-![Favourite Light Mode](https://github.com/BhupeshPruthi/WeatherUpdate/blob/main/Favourite_LightMode.png)
+![Search_Results](https://github.com/BhupeshPruthi/WeatherUpdates/blob/master/Search_Results.png)
 
+![Error_Message](https://github.com/BhupeshPruthi/WeatherUpdates/blob/master/Error_Message.png)
 
-
-![Favourite Dark Mode](https://github.com/BhupeshPruthi/WeatherUpdate/blob/main/Favourite_DarkMode.png)
-
-
-
-![Error Message](https://github.com/BhupeshPruthi/WeatherUpdate/blob/main/Error_Message.png)
