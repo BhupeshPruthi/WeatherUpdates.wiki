@@ -1,5 +1,5 @@
 The app has followed 
-* MVVM Design Pattern
+* At low level - MVVM Design
 * Singleton Design Pattern 
 * Delegates and Protocols
 
