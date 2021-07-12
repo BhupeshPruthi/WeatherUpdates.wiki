@@ -1,5 +1,10 @@
 Welcome to the WeatherUpdates wiki!
 
+Project: WeatherUpdate
+Xcode: 12.4
+OS: Catalina 10.5.6
+Swift: 5
+
 # The App support
 * Dark Mode
 * Current Location
